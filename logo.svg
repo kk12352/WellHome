@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 68" width="304" height="68" role="img" aria-label="WellHome">
+ <g fill="#e96737" transform="translate(34 34)">
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(0)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(45)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(90)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(135)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(180)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(225)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(270)"/>
+  <circle cx="0" cy="-20" r="12.4" transform="rotate(315)"/>
+  <circle r="21"/>
+  <path fill="#fff" d="M-14 0 0-13 14 0V13H4V2h-8v11h-10Z"/>
+ </g>
+ <text x="77" y="50" textLength="222" lengthAdjust="spacingAndGlyphs" fill="#124743" font-family="Georgia,serif" font-size="42" font-weight="bold">WellHome</text>
+</svg>
